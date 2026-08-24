@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+supabase
+earthengine-api
+pandas
+numpy
+scikit-learn
+xgboost
+joblib

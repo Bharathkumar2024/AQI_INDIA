@@ -1,0 +1,1388 @@
+{
+  "12.9603_77.6372": {
+    "city": "Bengaluru",
+    "village": null,
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "country": "India"
+  },
+  "8_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "8_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "8_94": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": "Lakshadweep",
+    "country": "India"
+  },
+  "9.5_74": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_75.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_77": {
+    "city": null,
+    "village": null,
+    "district": "Idukki",
+    "state": "Kerala",
+    "country": "India"
+  },
+  "9.5_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "9.5_80": {
+    "city": null,
+    "village": null,
+    "district": "Kilinochchi District",
+    "state": "Northern Province",
+    "country": "Sri Lanka"
+  },
+  "9.5_81.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_83": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_84.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_86": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_87.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "9.5_94": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": "Lakshadweep",
+    "country": "India"
+  },
+  "11_74": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_75.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_77": {
+    "city": "Coimbatore",
+    "village": null,
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "11_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "11_80": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": "India"
+  },
+  "11_81.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_83": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_84.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_86": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_87.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11_94": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_74": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Dakshina Kannada",
+    "state": "Karnataka",
+    "country": "India"
+  },
+  "12.5_77": {
+    "city": null,
+    "village": null,
+    "district": "Mandya",
+    "state": "Karnataka",
+    "country": "India"
+  },
+  "12.5_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Tirupattur",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "12.5_80": {
+    "city": null,
+    "village": null,
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "12.5_81.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_83": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_84.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_86": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_87.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "12.5_94": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "14_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "14_74": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "14_75.5": {
+    "city": "Shivamogga",
+    "village": null,
+    "district": "Shimoga",
+    "state": "Karnataka",
+    "country": "India"
+  },
+  "14_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Annamayya",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  },
+  "14_80": {
+    "city": null,
+    "village": null,
+    "district": "Tirupati",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  },
+  "14_81.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "14_83": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "14_84.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "14_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "14_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "14_94": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_74": {
+    "city": null,
+    "village": null,
+    "district": "South Goa",
+    "state": "Goa",
+    "country": "India"
+  },
+  "15.5_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Gadag",
+    "state": "Karnataka",
+    "country": "India"
+  },
+  "15.5_77": {
+    "city": null,
+    "village": null,
+    "district": "Kurnool",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  },
+  "15.5_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Nandyal",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  },
+  "15.5_80": {
+    "city": null,
+    "village": null,
+    "district": "Prakasam",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  },
+  "15.5_81.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_83": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_84.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_86": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_87.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "15.5_94": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "17_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "17_74": {
+    "city": null,
+    "village": null,
+    "district": "Sangli",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "17_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Sangli",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "17_77": {
+    "city": null,
+    "village": null,
+    "district": "Kalaburagi",
+    "state": "Karnataka",
+    "country": "India"
+  },
+  "17_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Ranga Reddy",
+    "state": "Telangana",
+    "country": "India"
+  },
+  "17_80": {
+    "city": null,
+    "village": null,
+    "district": "Suryapet",
+    "state": "Telangana",
+    "country": "India"
+  },
+  "17_81.5": {
+    "city": null,
+    "village": null,
+    "district": "East Godavari",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  },
+  "17_83": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "17_84.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "17_86": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "17_87.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "17_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "17_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "17_94": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "18.5_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "18.5_74": {
+    "city": null,
+    "village": null,
+    "district": "Pune",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "18.5_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Dharashiv",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "18.5_77": {
+    "city": null,
+    "village": null,
+    "district": "Latur",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "13.0008_80.2023": {
+    "city": "Chennai Corporation",
+    "village": null,
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "18.5_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Nizamabad",
+    "state": "Telangana",
+    "country": "India"
+  },
+  "18.5_80": {
+    "city": null,
+    "village": null,
+    "district": "Jayashankar Bhupalapally",
+    "state": "Telangana",
+    "country": "India"
+  },
+  "18.5_81.5": {
+    "city": null,
+    "village": null,
+    "district": "Sukma",
+    "state": "Chhattisgarh",
+    "country": "India"
+  },
+  "18.5_83": {
+    "city": null,
+    "village": null,
+    "district": "Koraput",
+    "state": "Odisha",
+    "country": "India"
+  },
+  "10.8797_78.5739": {
+    "city": null,
+    "village": null,
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "18.5_84.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": "India"
+  },
+  "18.5_86": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "18.5_87.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "18.5_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "18.5_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "18.5_94": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": "\u1019\u103c\u1014\u103a\u1019\u102c"
+  },
+  "20_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": "India"
+  },
+  "20_74": {
+    "city": null,
+    "village": null,
+    "district": "Nashik",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "10.8218_78.3829": {
+    "city": null,
+    "village": null,
+    "district": "Karur",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "20_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Chhatrapati Sambhajinagar",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "20_77": {
+    "city": null,
+    "village": null,
+    "district": "Hingoli",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "20_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Yavatmal",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "20_80": {
+    "city": null,
+    "village": null,
+    "district": "Gadchiroli",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "20_81.5": {
+    "city": "Kondagaon",
+    "village": null,
+    "district": null,
+    "state": "Chhattisgarh",
+    "country": "India"
+  },
+  "20_83": {
+    "city": null,
+    "village": null,
+    "district": "Kalahandi",
+    "state": "Odisha",
+    "country": "India"
+  },
+  "20_84.5": {
+    "city": null,
+    "village": null,
+    "district": "Ganjam",
+    "state": "Odisha",
+    "country": "India"
+  },
+  "20_86": {
+    "city": null,
+    "village": null,
+    "district": "Puri",
+    "state": "Odisha",
+    "country": "India"
+  },
+  "20_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "20_91.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "20_94": {
+    "city": "\u1021\u1019\u103a\u1038",
+    "village": null,
+    "district": "\u1021\u1019\u103a\u1038\u1001\u101b\u102d\u102f\u1004\u103a",
+    "state": "\u101b\u1001\u102d\u102f\u1004\u103a\u1015\u103c\u100a\u103a\u1014\u101a\u103a",
+    "country": "\u1019\u103c\u1014\u103a\u1019\u102c"
+  },
+  "21.5_72.5": {
+    "city": null,
+    "village": null,
+    "district": "Bharuch",
+    "state": "Gujarat",
+    "country": "India"
+  },
+  "11.2717_77.6086": {
+    "city": null,
+    "village": null,
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "21.5_74": {
+    "city": null,
+    "village": null,
+    "district": "Tapi",
+    "state": "Gujarat",
+    "country": "India"
+  },
+  "21.5_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Khargone",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "21.5_77": {
+    "city": null,
+    "village": null,
+    "district": "Amravati",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "21.5_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "21.5_80": {
+    "city": null,
+    "village": null,
+    "district": "Gondiya",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  "21.5_81.5": {
+    "city": null,
+    "village": null,
+    "district": "Bemetara",
+    "state": "Chhattisgarh",
+    "country": "India"
+  },
+  "21.5_83": {
+    "city": null,
+    "village": null,
+    "district": "Sarangarh-Bilaigarh",
+    "state": "Chhattisgarh",
+    "country": "India"
+  },
+  "21.5_84.5": {
+    "city": null,
+    "village": null,
+    "district": "Debagarh",
+    "state": "Odisha",
+    "country": "India"
+  },
+  "21.5_86": {
+    "city": null,
+    "village": null,
+    "district": "Kendujhar",
+    "state": "Odisha",
+    "country": "India"
+  },
+  "11.6361_78.1567": {
+    "city": null,
+    "village": null,
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "21.5_87.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": "India"
+  },
+  "21.5_89": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": "India"
+  },
+  "21.5_94": {
+    "city": "\u1019\u1004\u103a\u1038\u1010\u1015\u103a\u1019\u103c\u102d\u102f\u1037\u1014\u101a\u103a",
+    "village": null,
+    "district": "\u1019\u1004\u103a\u1038\u1010\u1015\u103a\u1001\u101b\u102d\u102f\u1004\u103a",
+    "state": "\u1001\u103b\u1004\u103a\u1038\u1015\u103c\u100a\u103a\u1014\u101a\u103a",
+    "country": "\u1019\u103c\u1014\u103a\u1019\u102c"
+  },
+  "23_72.5": {
+    "city": null,
+    "village": null,
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India"
+  },
+  "23_74": {
+    "city": null,
+    "village": null,
+    "district": "Dahod",
+    "state": "Gujarat",
+    "country": "India"
+  },
+  "23_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Indore",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "23_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Narsinghpur",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "21.5_91.5": {
+    "city": "\u0995\u0995\u09cd\u09b8\u09ac\u09be\u099c\u09be\u09b0 \u099c\u09c7\u09b2\u09be",
+    "village": null,
+    "district": null,
+    "state": "\u099a\u099f\u09cd\u099f\u0997\u09cd\u09b0\u09be\u09ae \u09ac\u09bf\u09ad\u09be\u0997",
+    "country": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6"
+  },
+  "23_80": {
+    "city": null,
+    "village": null,
+    "district": "Mandla",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "23_81.5": {
+    "city": null,
+    "village": null,
+    "district": "Anuppur",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "23_83": {
+    "city": null,
+    "village": null,
+    "district": "Surguja",
+    "state": "Chhattisgarh",
+    "country": "India"
+  },
+  "23_84.5": {
+    "city": null,
+    "village": null,
+    "district": "Gumla",
+    "state": "Jharkhand",
+    "country": "India"
+  },
+  "23_86": {
+    "city": null,
+    "village": null,
+    "district": "Seraikela-Kharsawan",
+    "state": "Jharkhand",
+    "country": "India"
+  },
+  "23_87.5": {
+    "city": null,
+    "village": null,
+    "district": "Bankura",
+    "state": "West Bengal",
+    "country": "India"
+  },
+  "13.08_80.27": {
+    "city": "Chennai Corporation",
+    "village": null,
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "8_72.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "16.108_86.8799": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "8_74": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "8_75.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "13.0147_80.2002": {
+    "city": "Chennai Corporation",
+    "village": null,
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "8_77": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "8_78.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "8_80": {
+    "city": null,
+    "village": null,
+    "district": "Puttalam District",
+    "state": "North Western Province",
+    "country": "Sri Lanka"
+  },
+  "8_81.5": {
+    "city": null,
+    "village": null,
+    "district": "Batticaloa District",
+    "state": "Eastern Province",
+    "country": "Sri Lanka"
+  },
+  "8_83": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "11.647_78.2107": {
+    "city": "Salem",
+    "village": null,
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "8_84.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "8_86": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "8_87.5": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": null
+  },
+  "23_89": {
+    "city": null,
+    "village": null,
+    "district": "\u09af\u09b6\u09cb\u09b0 \u099c\u09c7\u09b2\u09be",
+    "state": "\u0996\u09c1\u09b2\u09a8\u09be \u09ac\u09bf\u09ad\u09be\u0997",
+    "country": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6"
+  },
+  "23_91.5": {
+    "city": null,
+    "village": null,
+    "district": "\u09ab\u09c7\u09a8\u09c0 \u099c\u09c7\u09b2\u09be",
+    "state": "\u099a\u099f\u09cd\u099f\u0997\u09cd\u09b0\u09be\u09ae \u09ac\u09bf\u09ad\u09be\u0997",
+    "country": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6"
+  },
+  "23_94": {
+    "city": "\u1016\u101c\u1019\u103a\u1038\u1019\u103c\u102d\u102f\u1037\u1014\u101a\u103a",
+    "village": null,
+    "district": "\u1016\u101c\u1019\u103a\u1038\u1001\u101b\u102d\u102f\u1004\u103a",
+    "state": "\u1001\u103b\u1004\u103a\u1038\u1015\u103c\u100a\u103a\u1014\u101a\u103a",
+    "country": "\u1019\u103c\u1014\u103a\u1019\u102c"
+  },
+  "21.7799_78.3105": {
+    "city": null,
+    "village": null,
+    "district": "Betul",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "11.6552_78.1582": {
+    "city": "Salem",
+    "village": null,
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "13.026_80.332": {
+    "city": null,
+    "village": null,
+    "district": null,
+    "state": null,
+    "country": "India"
+  },
+  "12.5023_80.1562": {
+    "city": null,
+    "village": null,
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "24.5_72.5": {
+    "city": null,
+    "village": null,
+    "district": "Sirohi",
+    "state": "Rajasthan",
+    "country": "India"
+  },
+  "24.5_74": {
+    "city": null,
+    "village": null,
+    "district": "Udaipur",
+    "state": "Rajasthan",
+    "country": "India"
+  },
+  "24.5_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Neemuch",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "24.5_77": {
+    "city": null,
+    "village": null,
+    "district": "Baran",
+    "state": "Rajasthan",
+    "country": "India"
+  },
+  "24.5_78.5": {
+    "city": null,
+    "village": null,
+    "district": "Lalitpur",
+    "state": "Uttar Pradesh",
+    "country": "India"
+  },
+  "24.5_80": {
+    "city": null,
+    "village": null,
+    "district": "Panna",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "24.5_81.5": {
+    "city": null,
+    "village": null,
+    "district": "Rewa",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "24.5_83": {
+    "city": null,
+    "village": null,
+    "district": "Sonbhadra",
+    "state": "Uttar Pradesh",
+    "country": "India"
+  },
+  "24.5_84.5": {
+    "city": null,
+    "village": null,
+    "district": "Gaya",
+    "state": "Bihar",
+    "country": "India"
+  },
+  "24.5_86": {
+    "city": null,
+    "village": null,
+    "district": "Giridih",
+    "state": "Jharkhand",
+    "country": "India"
+  },
+  "24.5_87.5": {
+    "city": null,
+    "village": null,
+    "district": "Dumka",
+    "state": "Jharkhand",
+    "country": "India"
+  },
+  "24.5_89": {
+    "city": "\u09a8\u09be\u099f\u09cb\u09b0",
+    "village": null,
+    "district": "\u09a8\u09be\u099f\u09cb\u09b0 \u099c\u09c7\u09b2\u09be",
+    "state": "\u09b0\u09be\u099c\u09b6\u09be\u09b9\u09c0 \u09ac\u09bf\u09ad\u09be\u0997",
+    "country": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6"
+  },
+  "24.5_91.5": {
+    "city": "\u09a8\u09ac\u09c0\u0997\u099e\u09cd\u099c \u0989\u09aa\u099c\u09c7\u09b2\u09be",
+    "village": null,
+    "district": "\u09b9\u09ac\u09bf\u0997\u099e\u09cd\u099c \u099c\u09c7\u09b2\u09be",
+    "state": "\u09b8\u09bf\u09b2\u09c7\u099f \u09ac\u09bf\u09ad\u09be\u0997",
+    "country": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6"
+  },
+  "11.1672_77.3473": {
+    "city": null,
+    "village": null,
+    "district": "Tiruppur",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "12.5085_78.1979": {
+    "city": null,
+    "village": null,
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "11.6017_78.007": {
+    "city": null,
+    "village": null,
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "23.0225_72.5714": {
+    "city": null,
+    "village": null,
+    "district": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India"
+  },
+  "8.8053_78.1453": {
+    "city": "Thoothukudi",
+    "village": null,
+    "district": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "28.6328_77.2198": {
+    "city": "New Delhi",
+    "village": null,
+    "district": "New Delhi",
+    "state": "Delhi",
+    "country": "India"
+  },
+  "10.4787_76.2737": {
+    "city": "Thrissur",
+    "village": null,
+    "district": "Thrissur",
+    "state": "Kerala",
+    "country": "India"
+  },
+  "26_83": {
+    "city": null,
+    "village": null,
+    "district": "Azamgarh",
+    "state": "Uttar Pradesh",
+    "country": "India"
+  },
+  "26_84.5": {
+    "city": null,
+    "village": null,
+    "district": "Saran",
+    "state": "Bihar",
+    "country": "India"
+  },
+  "26_86": {
+    "city": null,
+    "village": null,
+    "district": "Darbhanga",
+    "state": "Bihar",
+    "country": "India"
+  },
+  "26_87.5": {
+    "city": null,
+    "village": null,
+    "district": "Araria District",
+    "state": "Bihar",
+    "country": "India"
+  },
+  "26_89": {
+    "city": "\u099c\u09b2\u09a2\u09be\u0995\u09be \u09b6\u09b9\u09b0",
+    "village": null,
+    "district": "\u09a8\u09c0\u09b2\u09ab\u09be\u09ae\u09be\u09b0\u09c0 \u099c\u09c7\u09b2\u09be",
+    "state": "\u09b0\u0982\u09aa\u09c1\u09b0 \u09ac\u09bf\u09ad\u09be\u0997",
+    "country": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6"
+  },
+  "26_91.5": {
+    "city": null,
+    "village": null,
+    "district": "Kamrup",
+    "state": "Assam",
+    "country": "India"
+  },
+  "26_94": {
+    "city": null,
+    "village": null,
+    "district": "Wokha",
+    "state": "Nagaland",
+    "country": "India"
+  },
+  "27.5_72.5": {
+    "city": null,
+    "village": null,
+    "district": "Phalodi",
+    "state": "Rajasthan",
+    "country": "India"
+  },
+  "27.5_74": {
+    "city": null,
+    "village": null,
+    "district": "Nagaur",
+    "state": "Rajasthan",
+    "country": "India"
+  },
+  "27.5_75.5": {
+    "city": null,
+    "village": null,
+    "district": "Sikar",
+    "state": "Rajasthan",
+    "country": "India"
+  },
+  "10.5325_76.2187": {
+    "city": "Thrissur",
+    "village": null,
+    "district": "Thrissur",
+    "state": "Kerala",
+    "country": "India"
+  },
+  "11.3306_77.7277": {
+    "city": "Erode",
+    "village": null,
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "country": "India"
+  },
+  "28.5554_77.0848": {
+    "city": "Delhi",
+    "village": null,
+    "district": "Old Delhi",
+    "state": "Delhi",
+    "country": "India"
+  },
+  "28.6665_77.217": {
+    "city": "Delhi",
+    "village": null,
+    "district": "Old Delhi",
+    "state": "Delhi",
+    "country": "India"
+  },
+  "26.9155_75.819": {
+    "city": "Jaipur Municipal Corporation",
+    "village": null,
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India"
+  }
+}
